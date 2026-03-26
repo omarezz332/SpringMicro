@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+eureka:
+  client:
+    register-with-eureka: false   # This server does not register itself
+    fetch-registry: false         # This server does not fetch registry from another server
+  server:
+    wait-time-in-ms-when-sync-empty: 0
